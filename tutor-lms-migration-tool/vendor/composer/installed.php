@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'themeum/tutor-lms-migration-tool',
-        'pretty_version' => '2.6.0',
-        'version' => '2.6.0.0',
-        'reference' => '4754455b47b2e70be0d7c7de4679a83e85bfc6ab',
+        'pretty_version' => '2.7.0',
+        'version' => '2.7.0.0',
+        'reference' => 'b1a88aba6dc0109ec2dd62ed45ef2ea0be2dc537',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'themeum/tutor-lms-migration-tool' => array(
-            'pretty_version' => '2.6.0',
-            'version' => '2.6.0.0',
-            'reference' => '4754455b47b2e70be0d7c7de4679a83e85bfc6ab',
+            'pretty_version' => '2.7.0',
+            'version' => '2.7.0.0',
+            'reference' => 'b1a88aba6dc0109ec2dd62ed45ef2ea0be2dc537',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
